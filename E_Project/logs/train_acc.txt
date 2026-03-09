@@ -1,0 +1,2 @@
+Binary classification: 99.35%
+Multi-class classification: 
